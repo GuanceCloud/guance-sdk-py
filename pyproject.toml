@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guance-openapi-sdk"
+version = "0.1.0"
+description = "Generated Guance OpenAPI SDK"
+requires-python = ">=3.8"
